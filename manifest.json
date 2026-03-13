@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "BC Player",
+  "version": "1.0.0",
+  "description": "BC Player Chrome Extension",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://bandcamp.com/album/*",
+        "https://*.bandcamp.com/album/*",
+        "https://bandcamp.com/track/*",
+        "https://*.bandcamp.com/track/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
